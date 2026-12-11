@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use the data or the code of this repository, please cite the preprint below. For the nearest-neighbour correlated loss and code/benchmark_nn.py, please also cite the two references listed. The explorer page and its data are under CC BY 4.0 (LICENSE), the code in code/ under the MIT licence (code/LICENSE)."
+title: "Kinetics of many-body subradiance in atom chains with strong hopping: data explorer and code"
+authors:
+  - family-names: Poddubny
+    given-names: Alexander N.
+    affiliation: Weizmann Institute of Science
+repository-code: "https://github.com/anpoddubny/kinetics-many-body-subradiance"
+url: "https://anpoddubny.github.io/kinetics-many-body-subradiance/"
+preferred-citation:
+  type: article
+  title: "Kinetics of many-body subradiance in atom chains with strong hopping"
+  authors:
+    - family-names: Poddubny
+      given-names: Alexander N.
+      affiliation: Weizmann Institute of Science
+  year: 2026
+  url: "https://arxiv.org/abs/2612.16374"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.16374"
+references:
+  - type: article
+    title: "Efficient Simulation of Nontrivial Dissipative Spin Chains via Stochastic Unraveling"
+    authors:
+      - family-names: Pocklington
+        given-names: A.
+      - family-names: Clerk
+        given-names: A. A.
+    journal: PRX Quantum
+    volume: 6
+    start: "030349"
+    year: 2025
+    doi: 10.1103/vptq-xy6h
+  - type: article
+    title: "Universal dynamics from a single-particle dark state"
+    authors:
+      - family-names: Daraban
+        given-names: R.
+      - family-names: Safavi-Naini
+        given-names: A.
+      - family-names: Schachenmayer
+        given-names: J.
+      - family-names: Maghrebi
+        given-names: M.
+    year: 2026
+    repository: "https://arxiv.org/abs/2605.16494"
+    identifiers:
+      - type: other
+        value: "arXiv:2605.16494"
